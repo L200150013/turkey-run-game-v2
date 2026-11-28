@@ -619,10 +619,10 @@ function drawEndScreen(ctx, game, escaped) {
     var gateTurkey = { x: 770, y: ground - 52, vy: 0, onGround: true, sliding: false, hidden: false, invincible: 0, runPhase: 0.6, lives: 1, stamina: 100 };
     drawTurkey(ctx, gateTurkey, game.world.elapsed);
   } else {
-    var sadTurkey = { x: w / 2 - 90, y: ground - 52, vy: 0, onGround: true, sliding: false, hidden: false, invincible: 0, runPhase: 0, lives: 0, stamina: 100 };
+    var sadTurkey = { x: w / 2 - 170, y: ground - 52, vy: 0, onGround: true, sliding: false, hidden: false, invincible: 0, runPhase: 0, lives: 0, stamina: 100 };
     drawTurkey(ctx, sadTurkey, game.world.elapsed);
     var proudFarmer = { gap: -50, state: "chase", runPhase: 0, bubble: null, bubbleTimer: 0, throwing: false };
-    var farmerAnchor = { x: w / 2 + 60 };
+    var farmerAnchor = { x: w / 2 + 130 };
     drawFarmer(ctx, proudFarmer, farmerAnchor, game.world.elapsed);
   }
 }
