@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gobble &amp; Gone — The Great Thanksgiving Escape</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1d12; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(100vw, 1280px); }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #f7b267;
+    image-rendering: auto;
+  }
+  #hint {
+    color: #f4d58d;
+    font: 13px sans-serif;
+    text-align: center;
+    padding: 8px 0 0;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="hint">SPACE / click jump &nbsp;·&nbsp; S slide &amp; hide &nbsp;·&nbsp; SHIFT sprint &nbsp;·&nbsp; R restart &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/world.js"></script>
+<script src="src/farmer.js"></script>
+<script src="src/player.js"></script>
+<script src="src/render.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
